@@ -10,11 +10,12 @@ The base structure of the backups dictates that the following folders and files 
 
     BMWData (folder)
     + BMWBackup.ver (file)
-    + Music (folder
+    + Music (folder)
       + data_1 (file)
       + data_1_count (file)
       + info (file)
 
+The `Music` folder contains a list of USB drive names that the iDrive system has collected over time. They will appear like `USB1` and `USB` or sometimes the actual name of the drive if it was set, like `LaCie`.
 
 # Metadata formats
 
