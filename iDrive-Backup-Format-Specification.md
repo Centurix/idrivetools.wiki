@@ -27,6 +27,13 @@ In the `Music` folder there are three files.
 
 ## data_1
 
+This file contains a list of all the USB drives that the iDrive system has seen over a period of time. The file contains a mount-point, name of the drive, a UNIX timestamp of the last time the drive was imported and the number of times the drive has been imported. The values are tab separated.
+
+    /USB1/	USB1	1606189131	1
+    /USB2/	USB2	1606189174	1
+    /USB3/	USB3	1606189195	1
+
+
 ## data_1_count
 
 ## info
