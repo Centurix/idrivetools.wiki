@@ -28,3 +28,15 @@ This is where idrivetools comes in handy:
 9. Run bmwpack over the edited files to create an updated backup folder
 10. Copy the new backup folder onto a USB drive
 11. Plug the USB drive into your car and restore the new backup to the iDrive music player
+
+### What else can this do?
+
+Along with the basic bmwpack and bmwunpack commands which deal with backups directly, there are two other commands.
+
+## bmwcreatenewbackup
+
+This command creates a basic backup folder structure. It does not create the metadata files that are found in a regular backup. These are create later using the bmwpack command.
+
+## bmwconvert
+
+This command takes a folder full of media files, in any structure, and converts it to a valid backup that can be restored back into a car.
