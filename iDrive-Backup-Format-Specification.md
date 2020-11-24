@@ -4,6 +4,8 @@ As of writing this page, only a single version of the iDrive backup has been obs
 
 * NBTV2
 
+This documentation has a 100% byte coverage of the files encountered in this version of the backup.
+
 # Folder hierarchy
 
 The base structure of the backups dictates that the following folders and files are mandatory (according to NBTV2)
@@ -72,4 +74,18 @@ Playlists are simple lists of media files using the drive names as the prefix of
 
 # DRM implementation
 
-To call this DRM is being generous. The format of the DMR'd files really consists of a bit inversion of either the entire file or just the first 2^17 bytes (131072 bytes)
+To call this DRM is being generous. The format of the DRM'd files really consists of a bit inversion of either the entire file or just the first 2<sup>17</sup> bytes (131,072 bytes). The choice of files that this applies to seems to meet the requirement of where it will prevent playback in a music player. The list of file types, their DRM'd extensions (there seem to be older extensions and newer extensions for some files) and if the file is completely inverted or only partially is:
+
+* MP3 - BR4, BR28 - Full inversion
+* MP4 - BR3, BR27 - Partial inversion
+* WMA - BR5, BR29 - Partial inversion
+* AAC - BR25 - Full inversion
+* FLAC - BR48 - Partial inversion
+* BMWP - BR30 - Full inversion
+* JPG - BR67 - Full inversion
+
+### Trailing un-converted bytes
+
+For files that are fully inverted, some of the bytes at the end of the file are left un-touched. The inversion process only inverts bytes up to the nearest byte count factor of 4 and then leaves the last 1 to 3 bytes un-converted.
+
+So if the file is 22 bytes long, only the first 20 bytes are inverted and the last 2 bytes remain the same. However a file with 24 bytes is fully inverted.
