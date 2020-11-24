@@ -45,12 +45,12 @@ This file contains a count of the number of drives listed in the `data_1` file. 
 
 This is the file that contains the most information about the backup itself. There are 6 lines in total. These may vary in different versions of the backups, but this is what has been observed in version `NBTV2`. All lines with the exception of the last line end with carriage returns.
 
-Line 1: A blank line containing just a carriage return (we have only observed a blank line so far in our backups)
-Line 2: A file count of all files in the backup that have a file extension beginning with `.BR`
-Line 3: A sum of all the character code values found in the `data_1` file (more on this below)
-Line 4: A byte sum of all the files in the backup that have a file extension beginning with `.BR`
-Line 5: The date that the backup was made in the format `YYYY-MM-DD HH:MM:SS` like `2020-11-24 13:47:20`
-Line 5: The version number of the iDrive software used to make the backup, like `NBTevo_E15413A`
+* Line 1: A blank line containing just a carriage return (we have only observed a blank line so far in our backups)
+* Line 2: A file count of all files in the backup that have a file extension beginning with `.BR`
+* Line 3: A sum of all the character code values found in the `data_1` file (more on this below)
+* Line 4: A byte sum of all the files in the backup that have a file extension beginning with `.BR`
+* Line 5: The date that the backup was made in the format `YYYY-MM-DD HH:MM:SS` like `2020-11-24 13:47:20`
+* Line 5: The version number of the iDrive software used to make the backup, like `NBTevo_E15413A`
 
 ### Line 3 - data_1 character code sum
 
